@@ -16,9 +16,9 @@
 
 I'm **Omar Adel Abouzeid**, a Flutter developer from Egypt. I'm studying Computer Science at **Assiut University** (expected graduation 2028), with an interest in building high-quality mobile applications.
 
-- Specialized in Flutter and cross-platform mobile development.
-- Focused on **E-commerce** applications.
-- Experienced in integrating Firebase services and backend APIs.
+- Completed the **NTI Mobile App Development (Flutter) Training** — built **Nectar Store** (team of 3), a grocery e-commerce app with Firebase Auth, Google Sign-In, and Cloud Firestore.
+- Specialized in Flutter and cross-platform mobile development, focused on **E-commerce** applications.
+- **Codeforces Specialist** (`0mar_2`, max rating 1467) · **ECPC 2026** (34th of 290 teams overall, 8th at Assiut University).
 - Always learning, building, and exploring new technologies.
 
 <img src="./divider.svg" width="100%" alt="" />
